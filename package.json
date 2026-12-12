@@ -67,7 +67,7 @@
     "@opencode/plugin": "2.1.4",
     "@opencode/schema": "2.4.5",
     "@types/bun": "1.4.5",
-    "effect": "4.0.1",
+    "effect": "4.2.0",
     "typescript": "7.0.2"
   }
 }
